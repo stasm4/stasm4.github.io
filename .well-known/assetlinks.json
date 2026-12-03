@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "ua.busyfikatsiya.game",
-        "sha256_cert_fingerprints": ["57:D7:4D:C1:23:52:65:C8:DE:22:8E:DD:51:C3:E1:96:6D:59:08:72:DB:9E:DF:2F:BD:61:E4:C6:BA:78:AA:2A"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "ua.busyfikatsiya.game",
+    "sha256_cert_fingerprints": [
+      "E4:74:F1:DD:70:48:9A:EC:E6:BC:A7:35:CA:F1:23:AE:93:14:51:E3:A5:CF:73:F2:44:B5:8B:D2:D2:4D:EC:0B",
+      "57:D7:4D:C1:23:52:65:C8:DE:22:8E:DD:51:C3:E1:96:6D:59:08:72:DB:9E:DF:2F:BD:61:E4:C6:BA:78:AA:2A"
+    ]
+  }
+}]
